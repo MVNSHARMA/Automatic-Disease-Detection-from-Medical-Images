@@ -1,0 +1,5 @@
+chmod +x zip_project.sh
+./zip_project.sh my_project my_project.zip
+
+
+

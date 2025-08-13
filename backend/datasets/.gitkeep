@@ -1,0 +1,2 @@
+# This file ensures the datasets directory is tracked by git
+# Dataset files will be ignored but the directory structure is preserved

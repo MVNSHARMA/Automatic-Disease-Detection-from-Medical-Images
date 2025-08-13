@@ -1,0 +1,10 @@
+{
+  "classes": [
+    "COVID-19",
+    "Normal",
+    "Pneumonia"
+  ],
+  "num_classes": 3,
+  "model_architecture": "resnet18",
+  "training_date": "2025-08-12T23:16:44.934245"
+}

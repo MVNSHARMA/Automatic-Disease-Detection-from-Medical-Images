@@ -1,0 +1,36 @@
+{
+  "pneumonia": {
+    "description": "Pneumonia is an infection that inflames the air sacs in one or both lungs which may fill with fluid.",
+    "measures": [
+      "Consult a physician for antibiotics if bacterial",
+      "Rest and stay hydrated",
+      "Use fever reducers and pain relievers as advised",
+      "Vaccination for prevention (e.g., pneumococcal, influenza)"
+    ]
+  },
+  "normal": {
+    "description": "No obvious abnormal findings. Note: Always rely on a licensed radiologist/doctor for conclusive diagnosis.",
+    "measures": [
+      "Maintain routine check-ups",
+      "Healthy diet and regular exercise",
+      "Avoid smoking and limit alcohol"
+    ]
+  },
+  "melanoma": {
+    "description": "Melanoma is a serious form of skin cancer that begins in cells known as melanocytes.",
+    "measures": [
+      "See a dermatologist promptly",
+      "Biopsy and staging by medical professionals",
+      "Follow prescribed treatment (surgery, immunotherapy, etc.)",
+      "Use sunscreen and protective clothing"
+    ]
+  },
+  "no_findings": {
+    "description": "The model did not detect a specific disease pattern. False negatives can occur; medical evaluation is recommended if symptoms persist.",
+    "measures": [
+      "Monitor symptoms",
+      "Seek medical advice if unwell",
+      "Follow screening guidelines"
+    ]
+  }
+} 
